@@ -6,5 +6,7 @@ DA BEST WIKI !!!
 i can edit wiki !
 
 how tu use : 
+
 -read the buttons
+
 -don't be retard
