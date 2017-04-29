@@ -27,7 +27,7 @@ Ici on remplace par le nom et prénom de la personne du CV en respectant les dé
 ***
    
 ### Conclusion
-Pour conclure on va reprendre des exemples du début et définir leur nom et dossier de sortie, avec l'annonce numéro 1 et la personne Pierre Dupont :
+Pour conclure on va reprendre des exemples du début et définir leur nom et dossier de sortie, avec l'**annonce numéro 1** et la personne **Pierre Dupont** :
 * nom de template -> chemin_de_sortie/nom_de_sortie.doc
 * 1P_NOM.doc -> dossier_de_sortie/annonce 1/type 1/P_DUPONT.doc
 * 2NOM.doc -> dossier_de_sortie/annonce 1/type 2/DUPONT.doc
