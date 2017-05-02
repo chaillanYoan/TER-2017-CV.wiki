@@ -11,7 +11,6 @@ Le type du template est définie par le chiffre présent (ou non) au début du n
 * Si un template commence par le chiffre 2 il sera créé dans : dossier_de_sortie/annonce_numero_X/type 2
 * Si un template commence par le chiffre 3 il sera créé dans : dossier_de_sortie/annonce_numero_X/type 3
 * ...
-* ...
 * Si un template ********ne commence pas******** par un chiffre il sera créé dans : dossier_de_sortie/annonce_numero_X/
    
 ***
