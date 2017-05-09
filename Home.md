@@ -18,3 +18,5 @@ Il suffit de recuperer le fichier app.zip et de le dezipper a l'endroit voulu.
 ## Details techniques
 
 [sources](https://github.com/chaillanYoan/TER-2017-CV/wiki/Sources)
+
+[uml](https://github.com/chaillanYoan/TER-2017-CV/wiki/UML)
