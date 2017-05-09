@@ -12,7 +12,7 @@ Il suffit de recuperer le fichier app.zip et de le dezipper a l'endroit voulu.
 
 [Normes des templates](https://github.com/chaillanYoan/TER-2017-CV/wiki/Normes-des-templates)
 
-[Gestion nom des templates pour la hiérarchie output](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-nom-des-templates-pour-la-hiérarchie-output)
+[Gestion des nom des templates pour la hiérarchie de sortie](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-nom-des-templates-pour-la-hiérarchie-output)
 
 
 ## Details techniques
