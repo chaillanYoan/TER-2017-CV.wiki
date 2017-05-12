@@ -1,8 +1,6 @@
 Les données à randomiser doivent être inscrites dans un ficher au format .xls (fichier excel). La première ligne de chaque colonne décrit une catégorie de données. Les lignes suivantes donnent les différentes valeurs que prend une catégorie de données. Le tableau 1 est un exemple de la façon dont ce fichier doit être organisé.
 
 Tableau 1 : fichier des données à randomiser (en .xls)
-***
-
 ![imageExcel](https://puu.sh/vKx7e/1bb206d152.png)
 _____
 ## Detail du fonctionnement
