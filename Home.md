@@ -4,7 +4,7 @@
 
 ## Installation
 
-Télécharger le fichier app.zip, puis le dé-zipper à l'emplacement souhaité.
+Télécharger le fichier "TER DOWNLOAD.zip", puis le dé-zipper à l'emplacement souhaité.
 
 ## Guide utilisateurs
 
