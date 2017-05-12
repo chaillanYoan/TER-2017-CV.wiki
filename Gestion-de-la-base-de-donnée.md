@@ -1,4 +1,4 @@
-Les données à randomiser doivent être inscrites dans un document au format .xls (document excel). La première ligne de chaque colonne décrit une catégorie de données. Les lignes suivantes donnent les différentes valeurs que prend une catégorie de données. Le tableau 1 est un exemple de la façon dont le documlent doit être organisé.
+Les données à randomiser doivent être inscrites dans un document au format .xls (document excel). La première ligne de chaque colonne décrit une catégorie de données. Les lignes suivantes donnent les différentes valeurs que prend une catégorie de données (voir tableau 1).
 
 <u>Tableau 1 : exemple de document des données à randomiser (en .xls)</u>
 
