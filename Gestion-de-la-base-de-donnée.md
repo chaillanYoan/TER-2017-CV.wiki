@@ -1,4 +1,4 @@
-Pour commencer les bases de données utilisées par ce programme sont des fiches excel au format .xls
+les données à randomiser doivent être inscrites dans un ficher au format .xsl (fichier excel). la première ligne de chaque colonne décrit une catégorie de données. Les lignes suivantes donnent les différentes valeurs que prend une catégorie de données.
 Pour illustrer le fonctionnement des bases de données nous allons nous appuyer sur un exemple.
 ![imageExcel](https://puu.sh/vKx7e/1bb206d152.png)
 _____
