@@ -4,7 +4,7 @@
 
 ## Installation
 
-Il suffit de recuperer le fichier app.zip et de le dezipper a l'endroit voulu.
+Télécharger le fichier app.zip, puis le dé-zipper à l'emplacement souhaité.
 
 ## Guide utilisateurs
 
