@@ -16,7 +16,7 @@ Télécharger le fichier "TER DOWNLOAD.zip", puis le dé-zipper à l'emplacement
 
 [Format des templates](https://github.com/chaillanYoan/TER-2017-CV/wiki/Normes-des-templates)
 
-[Gestion des noms des templates pour la hiérarchie de sortie](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-nom-des-templates-pour-la-hiérarchie-output)
+[Gestion des noms des templates pour la hiérarchie de sortie](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templates-pour-la-hiérarchie-de-sortie)
 
 
 ## Details techniques
