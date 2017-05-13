@@ -4,7 +4,7 @@
 
 ## Installation
 
-Télécharger le fichier "TER DOWNLOAD.zip", puis le dé-zipper à l'emplacement souhaité.
+Allez dans le dossier 'Téléchargement du projet' et télécharger le fichier "TER.zip", puis dézipper le à l'emplacement souhaité.
 
 ## Guide utilisateurs
 
