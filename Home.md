@@ -8,6 +8,10 @@ Télécharger le fichier "TER DOWNLOAD.zip", puis le dé-zipper à l'emplacement
 
 ## Guide utilisateurs
 
+[Guide d'utilisation](https://github.com/chaillanYoan/TER-2017-CV/wiki/Guide-d'utilisation-général-du-logiciel)
+
+### Précisions
+
 [Randomisation des données](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée)
 
 [Format des templates](https://github.com/chaillanYoan/TER-2017-CV/wiki/Normes-des-templates)
