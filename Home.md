@@ -10,7 +10,7 @@ Il faut avoir JAVA d'installé sur votre machine pour pouvoir lancer le logiciel
 
 Si JAVA n'est pas installé,
 
--Sous Linux : lancer la commande 'sudo apt-get install java' dans un terminal.
+-Sous Linux : Suivez les instructions à [cette adresse](https://www.java.com/fr/download/help/linux_x64_install.xml).
 
 -Sous Windows : Allez sur le lien suivant pour télécharger JAVA, https://www.java.com/fr/download/ .
 
