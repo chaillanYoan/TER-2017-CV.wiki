@@ -6,6 +6,14 @@
 
 Allez dans le dossier 'Téléchargement du projet' et télécharger le fichier "TER.zip", puis dézipper le à l'emplacement souhaité.
 
+Il faut avoir JAVA d'installer sur votre machine pour pouvoir lancer le logiciel.
+
+Si JAVA n'est pas installer,
+
+-Sous Linux : lancer la commande 'sudo apt-get install java' dans un terminal.
+
+-Sous Windows : Allez sur le lien suivant pour télécharger JAVA, https://www.java.com/fr/download/ .
+
 ## Guide utilisateurs
 
 [Guide d'utilisation](https://github.com/chaillanYoan/TER-2017-CV/wiki/Guide-d'utilisation-général-du-logiciel)
