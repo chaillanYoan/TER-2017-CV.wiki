@@ -12,7 +12,7 @@ Allez dans le dossier 'Téléchargement du projet' et télécharger le fichier "
 
 ### Précisions
 
-[Randomisation des données](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée)
+[Gestion de la base de données](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée)
 
 [Format des templates](https://github.com/chaillanYoan/TER-2017-CV/wiki/Normes-des-templates)
 
