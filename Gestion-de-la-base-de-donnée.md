@@ -21,3 +21,7 @@ les colonnes ayant une deuxieme ligne de meme couleur reste liée lors du mélan
 ![](https://puu.sh/vKxyK/033c2976e2.png)
 Ici on stock toutes les personnes qui serviront au testing, le programme ce chargera de mélanger les differents elements entre eux pour creer differentes "personnes" et remplira des cv avec ces données, par exemple il devra utiliser
 Alexandre, Morel et morelalexandre@gmail.com ensemble mais pourra l'associer avec le numero 00 00 00 00 00 et l'adresse 123, la couronne 13500
+
+### Notes importantes
+
+Ne pas laisser de ligne entierement vide au millieu de la base de donnée.
