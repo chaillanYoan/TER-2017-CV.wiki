@@ -3,5 +3,5 @@ Pour tout champs contenu dans la base de donnée il suffit de creer un champ ide
 {{nom}}
 Il est important que le texte a l'interieur des acollades soit strictement identique (memes majuscules, espacement, ...)
 Voici un exemple d'une partie d'un template de cv:
-![](https://puu.sh/vKxW9/2082d8aba7.png)
+![](https://puu.sh/vQyTd/8b0c7bdd86.png)
 Ici chaque champ sera remplacer par une des cases de la base de données lors de la génération des cv.
