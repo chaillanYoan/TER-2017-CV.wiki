@@ -4,15 +4,15 @@
 
 ## Installation
 
-Allez dans le dossier 'Téléchargement du projet' et télécharger le fichier "TER.zip", puis dézipper le à l'emplacement souhaité.
+Aller dans le dossier 'Téléchargement du projet' et télécharger le fichier "TER.zip", puis dézipper le à l'emplacement souhaité.
 
-Il faut avoir JAVA d'installé sur votre machine pour pouvoir lancer le logiciel.
+JAVA doit être installé sur votre ordinateur pour que le logiciel fonctionne.
 
 Si JAVA n'est pas installé,
 
--Sous Linux : Suivez les instructions à [cette adresse](https://www.java.com/fr/download/help/linux_x64_install.xml).
+-Sous Linux : Suivre les instructions [ici](https://www.java.com/fr/download/help/linux_x64_install.xml).
 
--Sous Windows : Allez sur le lien suivant pour télécharger JAVA, https://www.java.com/fr/download/ .
+-Sous Windows : Aller sur [ce lien](https://www.java.com/fr/download/) pour télécharger JAVA.
 
 ## Guide utilisateurs
 
