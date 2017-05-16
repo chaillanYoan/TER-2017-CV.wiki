@@ -10,7 +10,7 @@ JAVA doit être installé sur votre ordinateur pour que le logiciel fonctionne. 
 
 -Sous Linux : Suivre les instructions [ici](https://www.java.com/fr/download/help/linux_x64_install.xml).
 
--Sous Windows : Aller sur [ce lien](https://www.java.com/fr/download/) pour télécharger JAVA.
+-Sous Windows : Poursuivre sur [ce lien](https://www.java.com/fr/download/) pour télécharger JAVA.
 
 ## Guide utilisateurs
 
