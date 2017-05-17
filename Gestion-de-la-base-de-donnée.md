@@ -26,4 +26,4 @@ Alexandre, Morel et morelalexandre@gmail.com ensemble mais pourra l'associer ave
 
 - Ne pas laisser de ligne entièrement vide au milieu de la base de donnée.
 
-- Les colonnes 1 et 2 doivent toujours contenir respectivement les prénoms et les noms des personnes, car se sont les colonnes utilisées par le logiciel pour créer les noms des CV créés.
+- Les colonnes 1 et 2 doivent toujours contenir respectivement les prénoms et les noms des personnes, car se sont les colonnes utilisées par le logiciel pour créer les noms de sorrtie des CV créés.
