@@ -30,6 +30,3 @@ JAVA doit être installé sur votre ordinateur pour que le logiciel fonctionne. 
 [sources](https://github.com/chaillanYoan/TER-2017-CV/wiki/Sources)
 
 [uml](https://github.com/chaillanYoan/TER-2017-CV/wiki/UML)
-
-"rapport"
-https://docs.google.com/document/d/1W42MhWI7xKtGdCrCCSwvAfeOqB9C-BgFSRNaBt2UNPM/edit
