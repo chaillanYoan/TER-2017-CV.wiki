@@ -23,7 +23,7 @@ La base de données contient toutes les informations qui sont randomisées. Elle
 
 ![](https://puu.sh/vOtGA/1647b84bf0.png)
 
-Ici on doit sélectionner les templates qui seront utilisés et remplis lors de la génération des cv.
+Dans les deux grandes fenêtres centrales, il faut sélectionner les templates des Curriculum Vitæ et des lettres de motivation qui seront utilisés pour générer des candidats fictifs.
 
 ![](https://puu.sh/vOtKY/a29068fe5f.gif)
 
