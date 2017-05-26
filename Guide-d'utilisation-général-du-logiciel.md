@@ -14,7 +14,7 @@ Il est possible d'avoir des informations sur l'objet de chaque bouton ou champ. 
 
 
 ### La base de données
-la base de données contient toutes les informations qui sont randomisées. Elle doit être au format '.xls'. Pour plus de précisions, [veuillez suivre ce lien.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée).
+La base de données contient toutes les informations qui sont randomisées. Elle doit être au format '.xls'. Pour plus de précisions, [veuillez suivre ce lien.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée).
 
 ![](https://puu.sh/vOtF3/cf1c78e895.png)
 
