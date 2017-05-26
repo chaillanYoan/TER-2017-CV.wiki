@@ -1,6 +1,6 @@
 # Aperçu global
 
-Une fois le logiciel installé et lancé avec succès il s'agit de renseigner les différents champs, ici nous allons nous intéresser à tous les champs un par un.
+Une fois le logiciel installé et lancé avec succès, l'interface graphique est le suivant :
 
 ![](https://puu.sh/vOtru/b60ecfeb82.png)
 
