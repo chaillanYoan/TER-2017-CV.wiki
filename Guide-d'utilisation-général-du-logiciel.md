@@ -19,7 +19,7 @@ La base de données contient toutes les informations qui sont randomisées. Elle
 ![](https://puu.sh/vOtF3/cf1c78e895.png)
 
 
-### Les Templates des Curriculum Vitae et des lettres de motivation
+### Les Templates des Curriculum Vitæ et des lettres de motivation
 
 ![](https://puu.sh/vOtGA/1647b84bf0.png)
 
