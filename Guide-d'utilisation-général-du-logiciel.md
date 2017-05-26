@@ -28,10 +28,10 @@ Dans les deux grandes fenêtres centrales, il faut sélectionner les templates d
 ![](https://puu.sh/vOtKY/a29068fe5f.gif)
 
 Le format des templates est en '.doc'.
-Pour plus de détails sur comment remplir les templates [c'est par ici.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Normes-des-templates)
-Aller [ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templates-pour-la-hiérarchie-de-sortie) pour plus de précisions sur la construction des templates.
+Aller [ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Normes-des-templates) pour plus de précisions sur la construction des templates. 
+Aller [ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templates-pour-la-hiérarchie-de-sortie) pour plus de précisions sur le nom à attribuer aux templates.
 
-N.B : Il est possible de sélectionner plusieurs templates en même temps. Il faut sélectionner un premier fichier, rester appuyé sur 'maj', et sélectionner le dernier fichier d'une liste. Tous les fichiers entre le premier et le dernier seront sélectionnés. Il est aussi possible de supprimer un template sélectionné.
+N.B : Il est possible de sélectionner plusieurs templates en même temps. Il faut sélectionner un premier fichier en restant appuyé sur 'maj', et sélectionner le dernier fichier d'une liste. Tous les fichiers entre le premier et le dernier seront sélectionnés. Il est aussi possible de supprimer un template sélectionné.
 
 ### Dossier de destination
 
