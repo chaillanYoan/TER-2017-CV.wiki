@@ -6,7 +6,7 @@
 
 Aller dans le dossier 'Téléchargement du projet' et télécharger le fichier "TER.zip", puis dézipper-le à l'emplacement souhaité.
 
-JAVA doit être installé sur votre ordinateur pour que le logiciel fonctionne. S'il n'est pas installé,
+JAVA doit être installé sur votre ordinateur. Pour l'installer :
 
 -Sous Linux : Suivre les instructions [ici](https://www.java.com/fr/download/help/linux_x64_install.xml).
 
