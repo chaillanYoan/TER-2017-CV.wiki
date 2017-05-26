@@ -4,7 +4,7 @@ Une fois le logiciel installé et lancé avec succès, l'interface graphique est
 
 ![](https://puu.sh/vOtru/b60ecfeb82.png)
 
-On peut voir ici un aperçu global du logiciel, les champs en rouge sont obligatoires et devront être renseignés, une fois renseignés ils passeront au vert.
+Les champs en rouge doivent être renseignés. Une fois qu'ils le sont, ils deviennent vert :
 
 ![](https://puu.sh/vOtxo/a98a8a286a.gif)
 
