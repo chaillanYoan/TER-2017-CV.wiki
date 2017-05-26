@@ -8,18 +8,18 @@ Les champs en rouge doivent être renseignés. Une fois qu'ils le sont, ils devi
 
 ![](https://puu.sh/vOtxo/a98a8a286a.gif)
 
-De plus il est possible d'avoir de nombreuses informations sur la raison de chaque bouton/champ en laissant la souris sur le bouton ou sur le champ en question:
+Il est possible d'avoir des informations sur l'objet de chaque bouton ou champ. Il vous suffit de laisser la souris dessus :
 ![](https://puu.sh/vOuiB/4ef13b2ede.gif)
 
 
 
-### La base de donnée
-Elle doit être au format '.xls', il s'agit d'un fichier excel contenant toutes les informations nécessaires. Pour plus de précisions sur comment remplir ce fichier, [veuillez suivre ce lien.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée).
+### La base de données
+la base de données contient toutes les informations qui sont randomisées. Elle doit être au format '.xls'. Pour plus de précisions, [veuillez suivre ce lien.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée).
 
 ![](https://puu.sh/vOtF3/cf1c78e895.png)
 
 
-### Les Templates de Cv et de Lm
+### Les Templates des Curriculum Vitae et des lettres de motivation
 
 ![](https://puu.sh/vOtGA/1647b84bf0.png)
 
