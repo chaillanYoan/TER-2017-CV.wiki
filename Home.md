@@ -4,7 +4,7 @@
 
 ## Installation
 
-Aller dans le dossier 'Téléchargement du projet' et télécharger le fichier "TER.zip", puis dézipper-le à l'emplacement souhaité.
+Aller dans le dossier 'Téléchargement du projet' et télécharger le fichier "TER.zip". Dézipper le fichier à l'emplacement souhaité.
 
 JAVA doit être installé sur votre ordinateur. Pour l'installer :
 
