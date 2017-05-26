@@ -14,7 +14,7 @@ Il est possible d'avoir des informations sur l'objet de chaque bouton ou champ. 
 
 
 ### La base de données
-La base de données contient toutes les informations qui sont randomisées. Elle doit être au format '.xls'. Pour plus de précisions, [veuillez suivre ce lien.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée).
+La base de données contient toutes les informations qui sont randomisées. Elle doit être au format '.xls'. Aller [ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-de-la-base-de-donnée) pour plus de précisions sur la construction de la base de données.
 
 ![](https://puu.sh/vOtF3/cf1c78e895.png)
 
@@ -29,7 +29,7 @@ Dans les deux grandes fenêtres centrales, il faut sélectionner les templates d
 
 Le format des templates est en '.doc'.
 Pour plus de détails sur comment remplir les templates [c'est par ici.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Normes-des-templates)
-Cliquer [ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templates-pour-la-hiérarchie-de-sortie) Pour plus de détails sur la construction des templates.
+Aller [ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templates-pour-la-hiérarchie-de-sortie) pour plus de précisions sur la construction des templates.
 
 N.B : Il est possible de sélectionner plusieurs templates en même temps. Il faut sélectionner un premier fichier, rester appuyé sur 'maj', et sélectionner le dernier fichier d'une liste. Tous les fichiers entre le premier et le dernier seront sélectionnés. Il est aussi possible de supprimer un template sélectionné.
 
