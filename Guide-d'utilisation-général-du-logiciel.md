@@ -27,11 +27,11 @@ Dans les deux grandes fenêtres centrales, il faut sélectionner les templates d
 
 ![](https://puu.sh/vOtKY/a29068fe5f.gif)
 
-On peut voir qu'il est possible d'ajouter plusieurs fichiers à la fois (sélectionner un premier fichier, rester appuyé sur 'maj', sélectionner le dernier fichier que l'on veut, tous les fichiers entre le premier et le dernier seront également sélectionnés). Il est aussi possible de supprimer un fichier ajouté par mégarde.
-Le format utilisé pour les fichiers est le '.doc'.
+Le format des templates est en '.doc'.
 Pour plus de détails sur comment remplir les templates [c'est par ici.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Normes-des-templates)
-Pour plus de détails sur comment nommer les templates [c'est par là.](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templates-pour-la-hiérarchie-de-sortie)
+Cliquer [ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templates-pour-la-hiérarchie-de-sortie) Pour plus de détails sur la construction des templates.
 
+N.B : Il est possible de sélectionner plusieurs templates en même temps. Il faut sélectionner un premier fichier, rester appuyé sur 'maj', et sélectionner le dernier fichier d'une liste. Tous les fichiers entre le premier et le dernier seront sélectionnés. Il est aussi possible de supprimer un template sélectionné.
 
 ### Dossier de destination
 
