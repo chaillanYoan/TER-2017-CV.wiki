@@ -55,6 +55,7 @@ On accède aux options en cliquant sur le signe '+' :
 
 La première option détermine la graine pour la génération aléatoire.
 ![](http://imgur.com/C1YlE91.png)
+
 Si une graine est précisée, le logiciel produira les mêmes Curriculum Vitæ et les mêmes lettres de motivation.
 
 Il est possible d'assembler les Curriculum Vitæ et les lettres de motivation par type :
