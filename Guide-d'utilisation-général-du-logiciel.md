@@ -60,13 +60,18 @@ Si une graine est précisée, le logiciel produira les mêmes Curriculum Vitæ e
 
 Il est possible d'assembler les Curriculum Vitæ et les lettres de motivation par type :
 ![](http://imgur.com/qWWLl0Z.png)
-([Cliquez ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templaetes-pour-la-hiérarchie-de-sortie)Pour plus de détails sur le type. )
 
-La liaison des cv et lm:
+([Cliquez ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templaetes-pour-la-hiérarchie-de-sortie) pour plus de détails sur le type. )
+
+La liaison des urriculum Vitæ et des lettres de motivation:
+
 ![](http://imgur.com/xRUV032.png)
+
 En cochant cette case on force le programme a générer des groupes de cv sur les mêmes lignes dans le tableau.
 Si l'on veux par exemple que la première lm (1NOM LM) et que l'avant dernier cv (2Prénom Nom) soit générées ensemble dans ce tableau:
+
 ![](http://imgur.com/zPA8bs1.png) 
+
 Il faudra la faire descendre en la sélectionnant et en utilisant les boutons monter et descendre comme suit:
 ![](http://imgur.com/fqEUX0z.gif)
 (astuce : on peut utilisé les raccourcis 'alt+e' et 'alt+d', au lieu des boutons monter ou descendre)
