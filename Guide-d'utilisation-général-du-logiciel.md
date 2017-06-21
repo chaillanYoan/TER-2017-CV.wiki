@@ -49,18 +49,17 @@ Dans la première case, il faut préciser le nombre d'annonces auquel on souhait
 
 ### Options
 
-On peut y accéder en cliquant sur le texte nommé 'Option +' comme ceci:
+On accède aux options en cliquant sur le signe '+' :
 
 ![](http://imgur.com/8cETz0X.gif)
 
-Il y a l'option pour définir une graine pour la génération aléatoire.
+La première option détermine la graine pour la génération aléatoire.
 ![](http://imgur.com/C1YlE91.png)
-Si une graine est précisée et validée, le logiciel produira exactement les mêmes cv et lm pour un paramétrage identique, sinon les choix pourront être différent.
+Si une graine est précisée, le logiciel produira les mêmes Curriculum Vitæ et les mêmes lettres de motivation.
 
-
-Il est possible de demander que tous les cv et lm soient d'un même type au sein même d'une annonce lorsqu'on y répond en cochant cette case:
+Il est possible d'assembler les Curriculum Vitæ et les lettres de motivation par type :
 ![](http://imgur.com/qWWLl0Z.png)
-(Pour plus de détails sur ce que représente le type d'un cv [c'est par ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templates-pour-la-hiérarchie-de-sortie))
+([Cliquez ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templaetes-pour-la-hiérarchie-de-sortie)Pour plus de détails sur le type. )
 
 La liaison des cv et lm:
 ![](http://imgur.com/xRUV032.png)
