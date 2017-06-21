@@ -44,7 +44,7 @@ Il s'agit du dossier dans lequel les cv et les lm seront générés. Il suffit d
 
 ![](http://imgur.com/XI6Ty5p.png)
 
-Il faut ici préciser, à combien d'annonce on voudra répondre, puis combien de cv devront être crées pour chacune de ces annonces.
+Dans la première case, il faut préciser le nombre d'annonces auquel on souhaite répondre. Dans la seconde case, il faut préciser le nombre de candidatures qui doivent être créées pour chaque annonce.
 
 
 ### Options
