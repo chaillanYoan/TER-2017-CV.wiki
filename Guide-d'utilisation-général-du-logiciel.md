@@ -1,6 +1,6 @@
 # Aperçu global
 
-Une fois le logiciel est lancé avec succès, l'interface graphique est la suivante :
+Une fois que le logiciel est lancé avec succès, l'interface graphique est la suivante :
 
 ![](http://imgur.com/BbsM6xK.png)
 
