@@ -18,9 +18,9 @@ Les deux premières lignes contiennent des informations nécessaires au fonction
 
 Dans l'exemple ci-dessus, les colonnes ayant une deuxième ligne avec la même couleur (et donc le même numéro) signifie que les lignes de chacune des colonnes seront associés lors de la création des candidatures.
 
-### La base de donnée en elle même
+### Les autres éléments de la base de données
 
-![](http://imgur.com/cHEGjuO.png
+![imageExcel](http://imgur.com/cHEGjuO.png
 
 Ici on stock toutes les personnes qui serviront au testing, le programme ce chargera de mélanger les différents éléments entre eux pour créer différentes "personnes" et remplira des CV avec ces données, par exemple il devra utiliser
 Alexandre, Morel et morelalexandre@gmail.com ensemble mais pourra l'associer avec le numéro 00 00 00 00 00 et l'adresse 123, la couronne 13500
