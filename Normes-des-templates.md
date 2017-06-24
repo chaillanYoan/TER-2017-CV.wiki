@@ -1,7 +1,10 @@
-Pour vos templates de cv il y a une methode d'ecriture simple a respecter:
-Pour tout champs contenu dans la base de donnée il suffit de creer un champ identique entouré par 2 accolades ouvrantes puis 2 accolades fermantes. Par exemple:
+Pour les templates, la méthode d'ecriture à respecter est la suivante :
+Pour chaque colonne dans la base de donnée il doit y avoir le nom de la première colonne dans chaque template (le champ). Le champ doit être encadré par deux accolades de chaque côté : 
+
 {{nom}}
-Il est important que le texte a l'interieur des acollades soit strictement identique (memes majuscules, espacement, ...)
-Voici un exemple d'une partie d'un template de cv:
+
+Il est important que le texte à l'interieur des acollades soit strictement identique au titre de la colonne de la base de données (majuscules, espacement, etc) : 
+
 ![](http://imgur.com/j3KoMpp.png)
-Ici chaque champ sera remplacer par une des cases de la base de données lors de la génération des cv.
+
+Lors de la génération des candidatures, le texte dans chaque champ est aléatoirement remplacé par un des texte des lignes suivantes de chaque colonne auquel appartient un champ.
