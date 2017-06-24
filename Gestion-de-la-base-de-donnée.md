@@ -22,11 +22,10 @@ Dans l'exemple ci-dessus, les colonnes ayant une deuxième ligne avec la même c
 
 ![](http://imgur.com/cHEGjuO.png)
 
-Ici on stock toutes les personnes qui serviront au testing, le programme ce chargera de mélanger les différents éléments entre eux pour créer différentes "personnes" et remplira des CV avec ces données, par exemple il devra utiliser
-Alexandre, Morel et morelalexandre@gmail.com ensemble mais pourra l'associer avec le numéro 00 00 00 00 00 et l'adresse 123, la couronne 13500
+Les cellules encadrées contiennent tous les éléments qui seront dans les Curriculum Vitæ et de lettres de motivation lorsque les candidatures seront générées. Le programme se chargera de sélectionner aléatoirement les différents éléments pour générer les fausses candidatures.
 
 ### Notes importantes
 
-- Ne pas laisser de ligne entièrement vide au milieu de la base de donnée.
+- Ne pas laisser de ligne avec toutes les cellules vides au sein de la base de données.
 
-- Les colonnes 1 et 2 doivent toujours contenir respectivement les prénoms et les noms des personnes, car se sont les colonnes utilisées par le logiciel pour créer les noms de sortie des CV créés.
+- Les colonnes 1 et 2 doivent toujours contenir respectivement les prénoms et les noms. Le logiciel utilise ces colonnes pour créer les noms des document (en .doc).
