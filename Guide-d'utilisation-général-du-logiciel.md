@@ -1,4 +1,4 @@
-# Aperçu global
+# Première fenêtre
 
 Une fois que le logiciel est lancé avec succès, l'interface graphique est la suivante :
 
@@ -67,17 +67,19 @@ Liaison entre les Curriculum Vitæ et les lettres de motivation:
 ![](http://imgur.com/xRUV032.png)
 
 En cochant cette case, l'utilisateur force le programme à générer des candidatures dont les Curriculum Vitæ et les lettres de motivation d'une même ligne fonctionnent par paires.
-Par exemple, pour que la lettre de motivation de la première ligne du cadre de droite (1NOM LM) et que le Curriculum Vitæ de l'avant-dernière ligne du cadre de gauche (2Prénom Nom) soient utilisés pour une même candidature, on procède comme suit :
+Par exemple, pour que la lettre de motivation de la première ligne du cadre de droite (1NOM LM) et que le Curriculum Vitæ de l'avant-dernière ligne du cadre de gauche (2Prénom Nom) soient utilisés pour une même candidature, on procède de la façon suivante :
 
 ![](http://imgur.com/zPA8bs1.png) 
 
-Il faudra la faire descendre en la sélectionnant et en utilisant les boutons monter et descendre comme suit:
+Il faut faire descendre le template de la lettre de motivation de la première ligne vers l'avant-dernière ligne. On la sélectionne et on utilise les boutons << monter >> et << descendre >> :
+
 ![](http://imgur.com/fqEUX0z.gif)
-(astuce : on peut utilisé les raccourcis 'alt+e' et 'alt+d', au lieu des boutons monter ou descendre)
+Astuce : les raccourcis 'alt+e' et 'alt+d', remplacent <<monter >> et << descendre >>.
 
-# Deuxième partie
+# Seconde fenêtre
 
-Une fois tous les champs ci-dessus bien renseignés, il ne reste plus qu'a générer vos cv, pour ce faire commencer par cliquer sur le bouton 'génération des résultats'.
+Une fois que les champs sont renseignés, il ne reste plus qu'à générer les candidatures en cliquant sur 'génération des résultats' :  
+
 ![](http://imgur.com/Al3JrW5.png)
 
 Il vous amènera sur une page ou vous pouvez vérifier, si vous le voulez, les combinaisons choisies dans la base de donnée pour remplir vos cv/lm.
