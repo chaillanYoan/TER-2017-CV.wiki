@@ -16,7 +16,7 @@ Les deux premières lignes contiennent des informations nécessaires au fonction
 
 ![](http://imgur.com/nBZJhK5.png)
 
-Dans l'exemple ci-dessus, les colonnes ayant une deuxième ligne avec la même couleur indiquent que les << nom >>, << prénom >> et << courriel >> de chaque ligne seront associés lors de la création des candidatures.
+Dans l'exemple ci-dessus, les colonnes ayant une deuxième ligne avec la même couleur (et donc le même numéro) signifie que les lignes de chacune des colonnes seront associés lors de la création des candidatures.
 
 ### La base de donnée en elle même
 
