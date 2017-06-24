@@ -39,11 +39,11 @@ N.B : Il est possible de sélectionner plusieurs templates en même temps. Il fa
 C'est le dossier dans lequel les Curriculum Vitæ et les lettres de motivation seront générés pour chaque annonce.
 
 
-### Nombre d'annonce, nombre de Curriculum Vitæ
+### Nombre d'annonce, nombre de Curriculum Vitæ par annonce
 
 ![](http://imgur.com/XI6Ty5p.png)
 
-Dans << Nombre d'annonces >>, il faut préciser le nombre d'annonces auquel on souhaite répondre. Dans << nombre de Curriculum Vitæ >>, on inscrit le nombre de candidatures qui doivent être créées pour chaque annonce.
+Dans << Nombre d'annonces >>, il faut préciser le nombre d'annonces auquel on souhaite répondre. Dans << nombre de cv par annonce >>, on inscrit le nombre de candidatures qui doivent être créées pour chaque annonce.
 
 
 ### Options
@@ -78,9 +78,9 @@ Astuce : les raccourcis 'alt+e' et 'alt+d', remplacent <<monter >> et << descend
 
 # Seconde fenêtre
 
-Une fois que les champs sont renseignés, il ne reste plus qu'à générer les candidatures en cliquant sur 'génération des résultats' :  
+Une fois que les champs sont renseignés, il ne reste plus qu'à générer les candidatures en cliquant sur << génération des résultats >> :  
 
 ![](http://imgur.com/Al3JrW5.png)
 
-Il vous amènera sur une page ou vous pouvez vérifier, si vous le voulez, les combinaisons choisies dans la base de donnée pour remplir vos cv/lm.
-Ensuite il ne reste plus qu'a valider et attendre la confirmation du programme disant que toutes la génération de cv à été effectuée.
+Une seconde fenêtre apparaît. Elle présente un tableau des combinaisons générées pour chaque candidature de chaque annonce.
+Enfin, il ne reste plus qu'à valider les combinaisons du tableau et à attendre l'apparition d'un message pop-up qui confirme la création des candidatures.
