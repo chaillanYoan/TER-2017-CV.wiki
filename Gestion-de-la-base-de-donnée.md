@@ -20,7 +20,7 @@ Dans l'exemple ci-dessus, les colonnes ayant une deuxième ligne avec la même c
 
 ### Les autres éléments de la base de données
 
-![imageExcel](http://imgur.com/cHEGjuO.png
+![](http://imgur.com/cHEGjuO.png)
 
 Ici on stock toutes les personnes qui serviront au testing, le programme ce chargera de mélanger les différents éléments entre eux pour créer différentes "personnes" et remplira des CV avec ces données, par exemple il devra utiliser
 Alexandre, Morel et morelalexandre@gmail.com ensemble mais pourra l'associer avec le numéro 00 00 00 00 00 et l'adresse 123, la couronne 13500
