@@ -36,15 +36,14 @@ N.B : Il est possible de sélectionner plusieurs templates en même temps. Il fa
 ### Dossier de destination
 
 ![](http://imgur.com/ipkINaj.png)
+C'est le dossier dans lequel les Curriculum Vitæ et les lettres de motivation seront générés pour chaque annonce.
 
-Il s'agit du dossier dans lequel les cv et les lm seront générés. Il suffit de le renseigner et c'est bon.
 
-
-### Nombre d'annonce, nombre de cv
+### Nombre d'annonce, nombre de Curriculum Vitæ
 
 ![](http://imgur.com/XI6Ty5p.png)
 
-Dans la première case, il faut préciser le nombre d'annonces auquel on souhaite répondre. Dans la seconde case, il faut préciser le nombre de candidatures qui doivent être créées pour chaque annonce.
+Dans << Nombre d'annonces >>, il faut préciser le nombre d'annonces auquel on souhaite répondre. Dans << nombre de Curriculum Vitæ >>, on inscrit le nombre de candidatures qui doivent être créées pour chaque annonce.
 
 
 ### Options
