@@ -1,4 +1,4 @@
-Les données à randomiser sont inscrites dans un document au format .xls (document excel). La première ligne de chaque colonne décrit une catégorie de données. Les lignes suivantes donnent les différentes valeurs que prend une catégorie de données (voir tableau 1).
+Les données à randomiser sont inscrites dans un document au format .xls (document excel). La première ligne de chaque colonne décrit une catégorie de données. Les lignes suivantes donnent les différentes valeurs que prend une catégorie de données (tableau 1).
 
 <u>Tableau 1 : exemple de document des données à randomiser (en .xls)</u>
 
