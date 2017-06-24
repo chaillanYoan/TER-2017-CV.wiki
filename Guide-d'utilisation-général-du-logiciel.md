@@ -57,17 +57,17 @@ La première option détermine la graine pour la génération aléatoire.
 
 Si une graine est précisée, le logiciel produira les mêmes Curriculum Vitæ et les mêmes lettres de motivation aussi souvent que souhaité.
 
-Il est possible d'assembler les Curriculum Vitæ et les lettres de motivation par type :
+Il est possible d'assembler les Curriculum Vitæ et les lettres de motivation par type (ou qualité):
 ![](http://imgur.com/qWWLl0Z.png)
 
-([Cliquez ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templaetes-pour-la-hiérarchie-de-sortie) pour plus de détails sur le type. )
+([Cliquez ici](https://github.com/chaillanYoan/TER-2017-CV/wiki/Gestion-des-noms-des-templaetes-pour-la-hiérarchie-de-sortie) pour plus de détails sur le type (ou la qualité). )
 
-La liaison des urriculum Vitæ et des lettres de motivation:
+Liaison entre les Curriculum Vitæ et les lettres de motivation:
 
 ![](http://imgur.com/xRUV032.png)
 
-En cochant cette case on force le programme a générer des groupes de cv sur les mêmes lignes dans le tableau.
-Si l'on veux par exemple que la première lm (1NOM LM) et que l'avant dernier cv (2Prénom Nom) soit générées ensemble dans ce tableau:
+En cochant cette case, l'utilisateur force le programme à générer des candidatures dont les Curriculum Vitæ et les lettres de motivation d'une même ligne fonctionnent par paires.
+Par exemple, pour que la lettre de motivation de la première ligne du cadre de droite (1NOM LM) et que le Curriculum Vitæ de l'avant-dernière ligne du cadre de gauche (2Prénom Nom) soient utilisés pour une même candidature, on procède comme suit :
 
 ![](http://imgur.com/zPA8bs1.png) 
 
